@@ -1,0 +1,98 @@
+Product Sales Insights Dashboard
+ Project Overview
+
+The Product Sales Insights Dashboard is an interactive Power BI dashboard developed using the Sample Superstore dataset. It provides a comprehensive analysis of sales and profit performance across different states, product categories, sub-categories, products, and regions. The dashboard enables users to identify trends, top-performing products, and regional performance to support business decision-making.
+
+ Objectives
+Analyze overall sales and profit performance.
+Compare sales across product categories.
+Identify high-profit states and products.
+Monitor monthly sales trends.
+Analyze regional sales performance.
+Provide interactive filtering for business analysis.
+ Tools & Technologies
+Power BI Desktop
+Power Query
+DAX
+Sample Superstore Dataset
+ Dataset Information
+
+The dashboard uses the Sample Superstore dataset containing sales transactions with fields such as:
+
+Order ID
+Order Date
+Customer Name
+State
+Region
+Category
+Sub-Category
+Product Name
+Sales
+Profit
+Quantity
+Discount
+ Dashboard Features
+KPI Cards
+Total Sales
+Total Profit
+Interactive Slicer
+Region Filter
+Visualizations
+Total Profit by State (Donut Chart)
+Total Sales by Category (Pie Chart)
+Profit by Product Name (Column Chart)
+Sales by Month (Line Chart)
+Sales by Country and Region (Map)
+Sales by Sub-Category (Horizontal Bar Chart)
+ Key Business Insights
+California contributes the highest profit among all states.
+Office Supplies generate the highest sales compared to other categories.
+Sales reach their highest level in December, indicating strong year-end demand.
+Phones, Chairs, and Binders are among the top-selling sub-categories.
+A small number of products contribute significantly to overall profit.
+  Dashboard KPIs
+KPI	Value
+Total Sales	522.44K
+Total Profit	67.86K
+  Skills Demonstrated
+Data Cleaning
+Data Modeling
+DAX Calculations
+Interactive Dashboard Design
+Business Intelligence
+Data Visualization
+KPI Development
+Report Design
+Slicer Implementation
+Dashboard Preview
+
+Add a screenshot of your dashboard here.
+
+Example:
+
+Product_Sales_Insights_Dashboard.png
+ Project Structure
+Product-Sales-Insights-Dashboard/
+│
+├── Product Sales Insights.pbix
+├── Sample Superstore.csv
+├── Dashboard Screenshot.png
+├── README.md
+ Learning Outcomes
+
+Through this project, I learned:
+
+Designing professional Power BI dashboards
+Creating interactive reports using slicers
+Building KPI cards and business metrics
+Analyzing sales and profit performance
+Presenting business insights through visualizations
+Applying data visualization best practices
+
+Author
+
+Sakshi Dhaygude
+
+Aspiring Data Analyst passionate about transforming raw data into meaningful insights using Excel, SQL, Python, and Power BI.
+
+If you found this project helpful, consider giving it a Star on GitHub!
